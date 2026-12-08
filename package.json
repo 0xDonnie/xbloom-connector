@@ -1,0 +1,19 @@
+{
+  "name": "xbloom-connector",
+  "version": "1.0.0",
+  "description": "Unofficial MCP connector that lets Claude manage xBloom coffee recipes (Cloudflare Worker)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "1.2.4"
+  },
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "wrangler": "^4.171.1"
+  }
+}

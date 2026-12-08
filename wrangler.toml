@@ -1,0 +1,23 @@
+# Connettore xBloom - Cloudflare Worker
+name = "xbloom-connector"
+main = "src/app.js"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Spazio KV dedicato (token OAuth di Claude + sessione xBloom).
+# Crealo con: npx wrangler kv namespace create OAUTH_KV  e incolla qui l'id.
+[[kv_namespaces]]
+binding = "OAUTH_KV"
+id = "<ID-DEL-TUO-NAMESPACE-KV>"
+
+[observability]
+enabled = true
+
+# BASE_URL facoltativo: se lo lasci vuoto vale l'indirizzo workers.dev del Worker.
+# [vars]
+# BASE_URL = "https://xbloom-connector.<tuo-sottodominio>.workers.dev"
+
+# Segreti (si impostano con "npx wrangler secret put NOME", mai qui):
+#   XBLOOM_EMAIL     email dell'account xBloom
+#   XBLOOM_PASSWORD  password dell'account xBloom
+#   ACCESS_PASSWORD  password di accesso al connettore, almeno 12 caratteri
