@@ -1,0 +1,9 @@
+xBloom connector for Claude
+
+The xBloom protocol details (endpoints, RSA request encryption, recipe fields and
+machine limits) are derived from xbloom-py 0.6.1
+https://github.com/Alshekhi/xbloom-py
+Copyright (c) 2026 Mansour Alshekhi, MIT License.
+
+xBloom is a trademark of its owner. This project is unofficial and not
+affiliated with, authorized or endorsed by xBloom.
